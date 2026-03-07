@@ -37,7 +37,7 @@ function ccg_places_columns_content( $column, $post_id ) {
     }
 
     if ( 'region' === $column ) {
-        $terms = get_the_terms( $post_id, 'place_region' );
+        $terms = get_the_terms( $post_id, 'region' );
         if ( ! empty( $terms ) && ! is_wp_error( $terms ) ) {
             echo esc_html( implode( ', ', wp_list_pluck( $terms, 'name' ) ) );
         } else {

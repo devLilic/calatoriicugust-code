@@ -74,7 +74,7 @@ $price_icons = [
                         ',
 ];
 
-$region_terms = wp_get_post_terms($post_id, 'place_region');
+$region_terms = wp_get_post_terms($post_id, 'region');
 $region_name  = !empty($region_terms) ? $region_terms[0]->name : null;
 
 $short_desc = get_post_meta($post_id, '_ccg_place_short_description', true);
